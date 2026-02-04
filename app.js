@@ -12,6 +12,10 @@ let todos = [
     { id: 2, task: 'Build CRUD API', completed: false },
 ];
 
+app.get('/', (req, res) => {
+    res.send('Welcome to the Todo API!');
+});
+
 // GET All – Read
 app.get('/todos', (req, res) => {
     res.status(200).json(todos); // Send array as JSON
